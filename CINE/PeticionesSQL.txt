@@ -1,0 +1,31 @@
+﻿- He Creado la base de datos "CINE"
+CREATE DATABASE CINE;
+GO
+
+-- Uso la base de datos "CINE"
+USE CINE;
+GO
+
+-- He creado la tabla "PELICULAS" dentro de la base de datos "CINE"
+
+CREATE TABLE PELICULAS (
+    TitPelicula NVARCHAR(200) NOT NULL,
+    AnioEstreno INT NOT NULL,
+    Duracion INT NOT NULL,
+    Sinopsis NVARCHAR(MAX),
+    UrlImagen NVARCHAR(500),
+    CantEntradasDisponibles INT NOT NULL,
+    PrecioEntrada DECIMAL(5,2) NOT NULL
+);
+GO
+
+// He insertado cinco peliculas en la tabla "PELICULAS"
+
+INSERT INTO PELICULAS (TitPelicula, AnioEstreno, Duracion, Sinopsis, UrlImagen, CantEntradasDisponibles, PrecioEntrada)
+VALUES 
+('Avatar 3', 2026, 190, 'La aventura continúa en Pandora.', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTs6Zf6brOcznbS4vHz57Ebf5S3PvJRj6xdyw&s', 25, 7.10),
+('Idolos', 2025, 126, 'Una abuela que causa el caos en la ciudad.', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4I1G_8hKZXSq3d8GVPQC-OQV0xTfjJ5fbqw&s', 50, 9.00),
+('Zootropolis 2', 2026, 107, 'Vuelve la ciudad de animales más divertida.', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3JocHCDC-qaqWWvtos_sspnBCe-JbF-g71A&s', 31, 7.00),
+('Return To Silent Hill', 2026, 106, 'Regreso al terror de Silent Hill.', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0WiUoO_S3bSLQomi-KcSTDLSO_fQzKXt5iw&s', 24, 10.00),
+('Abuela Tremenda', 2025, 87, 'Drama musical sobre jóvenes artistas.', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTj712swZneS1QISEmleSH84o8uMaQ_wJ2Zrw&s', 12, 8.50);
+GO

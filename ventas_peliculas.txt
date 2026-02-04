@@ -1,0 +1,14 @@
+Película: Avatar 3
+Año de estreno: 2026
+Duración de la película: 190 min
+Precio por entrada: 7,10€
+Entradas vendidas: 5
+Entradas disponibles: 20
+-------------------------------
+Película: Idolos
+Año de estreno: 2025
+Duración de la película: 126 min
+Precio por entrada: 9,00€
+Entradas vendidas: 7
+Entradas disponibles: 43
+-------------------------------
